@@ -1,0 +1,158 @@
+[
+  {
+    "ticker": "053300",
+    "name": "한국정보인증",
+    "market": "KOSDAQ",
+    "close": 10940,
+    "change_rate": 29.93,
+    "direction": "양봉",
+    "trading_value": 284797651590,
+    "volume_surge": 36.5,
+    "sector": "소프트웨어 개발 및 공급업",
+    "week52_low": 3780.0,
+    "week52_high": 8420.0,
+    "week52_pct": 100.0,
+    "related_stocks": [
+      {
+        "ticker": "263860",
+        "name": "지니언스",
+        "close": 70700,
+        "change_rate": 29.96,
+        "trading_value": 374272423500
+      },
+      {
+        "ticker": "356680",
+        "name": "엑스게이트",
+        "close": 33150,
+        "change_rate": 4.57,
+        "trading_value": 371599105125
+      },
+      {
+        "ticker": "053800",
+        "name": "안랩",
+        "close": 189000,
+        "change_rate": 13.58,
+        "trading_value": 249452992450
+      },
+      {
+        "ticker": "041460",
+        "name": "한국전자인증",
+        "close": 4545,
+        "change_rate": 22.84,
+        "trading_value": 96823119294
+      },
+      {
+        "ticker": "203650",
+        "name": "드림시큐리티",
+        "close": 3785,
+        "change_rate": 5.14,
+        "trading_value": 76468479268
+      }
+    ],
+    "streak": 1
+  },
+  {
+    "ticker": "054920",
+    "name": "한컴위드",
+    "market": "KOSDAQ",
+    "close": 7400,
+    "change_rate": 25.42,
+    "direction": "양봉",
+    "trading_value": 232524215280,
+    "volume_surge": 21.2,
+    "sector": "소프트웨어 개발 및 공급업",
+    "week52_low": 2795.0,
+    "week52_high": 8980.0,
+    "week52_pct": 46.5,
+    "related_stocks": [
+      {
+        "ticker": "263860",
+        "name": "지니언스",
+        "close": 70700,
+        "change_rate": 29.96,
+        "trading_value": 374272423500
+      },
+      {
+        "ticker": "356680",
+        "name": "엑스게이트",
+        "close": 33150,
+        "change_rate": 4.57,
+        "trading_value": 371599105125
+      },
+      {
+        "ticker": "053800",
+        "name": "안랩",
+        "close": 189000,
+        "change_rate": 13.58,
+        "trading_value": 249452992450
+      },
+      {
+        "ticker": "041460",
+        "name": "한국전자인증",
+        "close": 4545,
+        "change_rate": 22.84,
+        "trading_value": 96823119294
+      },
+      {
+        "ticker": "203650",
+        "name": "드림시큐리티",
+        "close": 3785,
+        "change_rate": 5.14,
+        "trading_value": 76468479268
+      }
+    ],
+    "streak": 1
+  },
+  {
+    "ticker": "158430",
+    "name": "아톤",
+    "market": "KOSDAQ",
+    "close": 9140,
+    "change_rate": 29.46,
+    "direction": "양봉",
+    "trading_value": 226572141610,
+    "volume_surge": 11.1,
+    "sector": "소프트웨어 개발 및 공급업",
+    "week52_low": 3300.0,
+    "week52_high": 11370.0,
+    "week52_pct": 47.6,
+    "related_stocks": [
+      {
+        "ticker": "263860",
+        "name": "지니언스",
+        "close": 70700,
+        "change_rate": 29.96,
+        "trading_value": 374272423500
+      },
+      {
+        "ticker": "356680",
+        "name": "엑스게이트",
+        "close": 33150,
+        "change_rate": 4.57,
+        "trading_value": 371599105125
+      },
+      {
+        "ticker": "053800",
+        "name": "안랩",
+        "close": 189000,
+        "change_rate": 13.58,
+        "trading_value": 249452992450
+      },
+      {
+        "ticker": "041460",
+        "name": "한국전자인증",
+        "close": 4545,
+        "change_rate": 22.84,
+        "trading_value": 96823119294
+      },
+      {
+        "ticker": "203650",
+        "name": "드림시큐리티",
+        "close": 3785,
+        "change_rate": 5.14,
+        "trading_value": 76468479268
+      }
+    ],
+    "streak": 1
+  }
+]
