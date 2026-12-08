@@ -1,0 +1,54 @@
+[
+  {
+    "ticker": "443670",
+    "name": "에스피소프트",
+    "market": "KOSDAQ",
+    "close": 9980,
+    "change_rate": 29.95,
+    "direction": "양봉",
+    "trading_value": 340852816765,
+    "volume_surge": 10.2,
+    "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+    "week52_low": 2520.0,
+    "week52_high": 8040.0,
+    "week52_pct": 96.6,
+    "related_stocks": [
+      {
+        "ticker": "018260",
+        "name": "삼성에스디에스",
+        "close": 279000,
+        "change_rate": 6.49,
+        "trading_value": 254867404750
+      },
+      {
+        "ticker": "064400",
+        "name": "LG씨엔에스",
+        "close": 90000,
+        "change_rate": 4.65,
+        "trading_value": 229993590950
+      },
+      {
+        "ticker": "136540",
+        "name": "윈스테크넷",
+        "close": 19630,
+        "change_rate": 14.73,
+        "trading_value": 97937793265
+      },
+      {
+        "ticker": "039980",
+        "name": "폴라리스AI",
+        "close": 5260,
+        "change_rate": 12.03,
+        "trading_value": 37379608810
+      },
+      {
+        "ticker": "038680",
+        "name": "에스넷",
+        "close": 4290,
+        "change_rate": 10.57,
+        "trading_value": 34231911638
+      }
+    ],
+    "streak": 1
+  }
+]
