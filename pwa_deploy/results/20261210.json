@@ -1,0 +1,106 @@
+[
+  {
+    "ticker": "125490",
+    "name": "한라캐스트",
+    "market": "KOSDAQ",
+    "close": 14500,
+    "change_rate": 18.95,
+    "direction": "양봉",
+    "trading_value": 216727986910,
+    "volume_surge": 10.8,
+    "sector": "자동차 신품 부품 제조업",
+    "week52_low": 6060.0,
+    "week52_high": 25350.0,
+    "week52_pct": 31.8,
+    "related_stocks": [
+      {
+        "ticker": "012330",
+        "name": "현대모비스",
+        "close": 382000,
+        "change_rate": 1.46,
+        "trading_value": 228086775750
+      },
+      {
+        "ticker": "448900",
+        "name": "한국피아이엠",
+        "close": 70800,
+        "change_rate": 20.82,
+        "trading_value": 95407544800
+      },
+      {
+        "ticker": "212560",
+        "name": "네오오토",
+        "close": 13720,
+        "change_rate": 15.0,
+        "trading_value": 35075629260
+      },
+      {
+        "ticker": "006660",
+        "name": "삼성공조",
+        "close": 11900,
+        "change_rate": 0.76,
+        "trading_value": 29766269920
+      },
+      {
+        "ticker": "204320",
+        "name": "HL만도",
+        "close": 40450,
+        "change_rate": 3.45,
+        "trading_value": 24694145350
+      }
+    ],
+    "streak": 1
+  },
+  {
+    "ticker": "437730",
+    "name": "삼현",
+    "market": "KOSDAQ",
+    "close": 83300,
+    "change_rate": 24.7,
+    "direction": "양봉",
+    "trading_value": 375295503550,
+    "volume_surge": 6.7,
+    "sector": "자동차 신품 부품 제조업",
+    "week52_low": 25900.0,
+    "week52_high": 76900.0,
+    "week52_pct": 80.4,
+    "related_stocks": [
+      {
+        "ticker": "012330",
+        "name": "현대모비스",
+        "close": 382000,
+        "change_rate": 1.46,
+        "trading_value": 228086775750
+      },
+      {
+        "ticker": "448900",
+        "name": "한국피아이엠",
+        "close": 70800,
+        "change_rate": 20.82,
+        "trading_value": 95407544800
+      },
+      {
+        "ticker": "212560",
+        "name": "네오오토",
+        "close": 13720,
+        "change_rate": 15.0,
+        "trading_value": 35075629260
+      },
+      {
+        "ticker": "006660",
+        "name": "삼성공조",
+        "close": 11900,
+        "change_rate": 0.76,
+        "trading_value": 29766269920
+      },
+      {
+        "ticker": "204320",
+        "name": "HL만도",
+        "close": 40450,
+        "change_rate": 3.45,
+        "trading_value": 24694145350
+      }
+    ],
+    "streak": 1
+  }
+]
