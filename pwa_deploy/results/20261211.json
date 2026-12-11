@@ -1,0 +1,18 @@
+[
+  {
+    "ticker": "0035S0",
+    "name": "빅웨이브로보틱스",
+    "market": "KOSDAQ",
+    "close": 28850,
+    "change_rate": 8.05,
+    "direction": "양봉",
+    "trading_value": 231867065025,
+    "volume_surge": 3.7,
+    "sector": "기타",
+    "week52_low": 12850.0,
+    "week52_high": 60000.0,
+    "week52_pct": 28.5,
+    "related_stocks": [],
+    "streak": 1
+  }
+]
