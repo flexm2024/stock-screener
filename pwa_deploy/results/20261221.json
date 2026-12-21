@@ -1,0 +1,40 @@
+[
+  {
+    "ticker": "005380",
+    "name": "현대자동차",
+    "market": "KOSPI",
+    "close": 314000,
+    "change_rate": 15.23,
+    "direction": "양봉",
+    "trading_value": 703242185500,
+    "volume_surge": 5.3,
+    "sector": "자동차용 엔진 및 자동차 제조업",
+    "week52_low": 240500.0,
+    "week52_high": 783000.0,
+    "week52_pct": 6.3,
+    "related_stocks": [
+      {
+        "ticker": "000270",
+        "name": "기아",
+        "close": 103200,
+        "change_rate": 7.17,
+        "trading_value": 102627801000
+      },
+      {
+        "ticker": "003620",
+        "name": "KG모빌리티",
+        "close": 2100,
+        "change_rate": 2.69,
+        "trading_value": 616811277
+      },
+      {
+        "ticker": "092780",
+        "name": "DYP",
+        "close": 2950,
+        "change_rate": 0.85,
+        "trading_value": 65816172
+      }
+    ],
+    "streak": 1
+  }
+]
