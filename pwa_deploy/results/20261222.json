@@ -1,0 +1,54 @@
+[
+  {
+    "ticker": "054920",
+    "name": "한컴위드",
+    "market": "KOSDAQ",
+    "close": 8080,
+    "change_rate": 25.86,
+    "direction": "양봉",
+    "trading_value": 277518512915,
+    "volume_surge": 5.3,
+    "sector": "소프트웨어 개발 및 공급업",
+    "week52_low": 2795.0,
+    "week52_high": 8980.0,
+    "week52_pct": 59.9,
+    "related_stocks": [
+      {
+        "ticker": "053800",
+        "name": "안랩",
+        "close": 342500,
+        "change_rate": 3.79,
+        "trading_value": 247696494750
+      },
+      {
+        "ticker": "480200",
+        "name": "인터엑스",
+        "close": 9060,
+        "change_rate": -28.55,
+        "trading_value": 114017556510
+      },
+      {
+        "ticker": "356680",
+        "name": "엑스게이트",
+        "close": 34000,
+        "change_rate": 3.19,
+        "trading_value": 95922644425
+      },
+      {
+        "ticker": "203650",
+        "name": "드림시큐리티",
+        "close": 3805,
+        "change_rate": -0.65,
+        "trading_value": 65793211673
+      },
+      {
+        "ticker": "263860",
+        "name": "지니언스",
+        "close": 62600,
+        "change_rate": 1.13,
+        "trading_value": 51108982700
+      }
+    ],
+    "streak": 1
+  }
+]
