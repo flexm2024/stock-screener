@@ -1,0 +1,54 @@
+[
+  {
+    "ticker": "027360",
+    "name": "아주IB투자",
+    "market": "KOSDAQ",
+    "close": 5130,
+    "change_rate": 24.51,
+    "direction": "양봉",
+    "trading_value": 236771021795,
+    "volume_surge": 5.1,
+    "sector": "기타 금융업",
+    "week52_low": 2205.0,
+    "week52_high": 19950.0,
+    "week52_pct": 16.3,
+    "related_stocks": [
+      {
+        "ticker": "402340",
+        "name": "SK스퀘어",
+        "close": 709000,
+        "change_rate": 2.16,
+        "trading_value": 108807505500
+      },
+      {
+        "ticker": "100790",
+        "name": "미래에셋벤처투자",
+        "close": 23200,
+        "change_rate": 9.18,
+        "trading_value": 79206115050
+      },
+      {
+        "ticker": "229640",
+        "name": "LS에코에너지",
+        "close": 44700,
+        "change_rate": -13.04,
+        "trading_value": 32945337525
+      },
+      {
+        "ticker": "034730",
+        "name": "SK",
+        "close": 535000,
+        "change_rate": 0.0,
+        "trading_value": 24296549000
+      },
+      {
+        "ticker": "105560",
+        "name": "KB금융",
+        "close": 144300,
+        "change_rate": 1.12,
+        "trading_value": 20383381550
+      }
+    ],
+    "streak": 1
+  }
+]
